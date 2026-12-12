@@ -1,0 +1,14 @@
+{
+  "model_name": "whisper",
+  "model_id": "large-v3-turbo",
+  "language": "ru",
+  "dataset_fingerprint": "unknown",
+  "normalizer_version": "1",
+  "decoding": {
+    "language": "ru",
+    "beam_size": 5
+  },
+  "model_revision": null,
+  "device": "cuda",
+  "precision": "float16"
+}

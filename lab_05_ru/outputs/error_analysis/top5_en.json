@@ -1,0 +1,127 @@
+[
+  {
+    "rank": 1,
+    "dataset_index": 188,
+    "item_id": "1996",
+    "language": "en",
+    "reference": "australia's mitchell gourley finished eleventh in the men's standing super-g czech competitor oldrich jelinek finished sixteenth in the men's sitting super-g",
+    "audio_seconds": 15.6,
+    "models": {
+      "whisper": {
+        "hypothesis": "Australia's Mitchell Gowry finished 11th in the men's standing Super G. Chet's competitor Ulrich Joklin finished 16th in the men's sitting Super G.",
+        "wer": 0.47619047619047616,
+        "word_errors": 10
+      },
+      "gigaam": {
+        "hypothesis": "australia's mitchell gowrie finished eleventh in the men's standing super g chets competitor ulrich juklin finished sixteenth in the men's sitting super g",
+        "wer": 0.38095238095238093,
+        "word_errors": 8
+      },
+      "nemotron": {
+        "hypothesis": "Australia's Mitchell Gowry finished the eleventh in the men's standing Super Ghet's competitor Ulrick Jucklyn finished sixteenth in the men's sitting Super G. ",
+        "wer": 0.38095238095238093,
+        "word_errors": 8
+      }
+    }
+  },
+  {
+    "rank": 2,
+    "dataset_index": 270,
+    "item_id": "1978",
+    "language": "en",
+    "reference": "for the springboks it ended a five-match losing streak",
+    "audio_seconds": 4.02,
+    "models": {
+      "whisper": {
+        "hypothesis": "For the spring box, it ended a five match losing streak.",
+        "wer": 0.4444444444444444,
+        "word_errors": 4
+      },
+      "gigaam": {
+        "hypothesis": "for the springboks it ended a five match losing streak",
+        "wer": 0.2222222222222222,
+        "word_errors": 2
+      },
+      "nemotron": {
+        "hypothesis": "For the spring box, it ended a five match losing streak. ",
+        "wer": 0.4444444444444444,
+        "word_errors": 4
+      }
+    }
+  },
+  {
+    "rank": 3,
+    "dataset_index": 250,
+    "item_id": "1996",
+    "language": "en",
+    "reference": "australia's mitchell gourley finished eleventh in the men's standing super-g czech competitor oldrich jelinek finished sixteenth in the men's sitting super-g",
+    "audio_seconds": 13.98,
+    "models": {
+      "whisper": {
+        "hypothesis": "Australia's Mitchell Gourley finished 11th in the men's standing Super G. Czech competitor Uldrich Delenic finished 16th in the men's sitting Super G.",
+        "wer": 0.38095238095238093,
+        "word_errors": 8
+      },
+      "gigaam": {
+        "hypothesis": "australia's mitchell gorley finished eleventh in the men's standing super g czech competitor aldrich delenic finished sixteenth in the men's sitting super g",
+        "wer": 0.3333333333333333,
+        "word_errors": 7
+      },
+      "nemotron": {
+        "hypothesis": "Australia's Mitchell Gorley finished eleventh in the men standing super G check competitor Oldrich Delenick finished sixteenth in the men sitting Superg. ",
+        "wer": 0.3333333333333333,
+        "word_errors": 7
+      }
+    }
+  },
+  {
+    "rank": 4,
+    "dataset_index": 176,
+    "item_id": "1885",
+    "language": "en",
+    "reference": "between 10:00-11:00 pm mdt a fire was started by the inmates in the yard",
+    "audio_seconds": 8.94,
+    "models": {
+      "whisper": {
+        "hypothesis": "Between 10 to 11 p.m. mountain time, a fire was started by the inmates in the yard.",
+        "wer": 0.35714285714285715,
+        "word_errors": 5
+      },
+      "gigaam": {
+        "hypothesis": "between ten to eleven p mountain time a fire was started by the inmates in the yard",
+        "wer": 0.42857142857142855,
+        "word_errors": 6
+      },
+      "nemotron": {
+        "hypothesis": "Between ten to eleven PM Mountain, a fire was started by the inmates in the yard. ",
+        "wer": 0.2857142857142857,
+        "word_errors": 4
+      }
+    }
+  },
+  {
+    "rank": 5,
+    "dataset_index": 427,
+    "item_id": "1891",
+    "language": "en",
+    "reference": "lakkha singh presented the chhappan bhog bhajan as well singer raju khandelwal was accompanying him",
+    "audio_seconds": 14.74,
+    "models": {
+      "whisper": {
+        "hypothesis": "Lak Ha Singh presented the Chapan Bajan as well. Singer Raju Khandelwal was accompanying him.",
+        "wer": 0.3333333333333333,
+        "word_errors": 5
+      },
+      "gigaam": {
+        "hypothesis": "lach singh presented the chapan bajan as well singer raju kandel was accompanying him",
+        "wer": 0.3333333333333333,
+        "word_errors": 5
+      },
+      "nemotron": {
+        "hypothesis": "Lakha Singh presented the Shapan Black Bhajan as well singer Raju Kandewal was accompanying him. ",
+        "wer": 0.26666666666666666,
+        "word_errors": 4
+      }
+    }
+  }
+]

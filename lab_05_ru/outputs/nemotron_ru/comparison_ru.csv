@@ -1,0 +1,4 @@
+model,model_id,model_revision,decoding,wer,cer,audio_seconds,inference_seconds,rtf,device,precision,status
+whisper,,,,,,,,,,,отсутствует
+nemotron,nvidia/nemotron-3.5-asr-streaming-0.6b,default,"{""mode"": ""offline"", ""target_lang"": ""ru-RU""}",0.1378,0.0562,8993.82,235.20,0.0262,cuda,float16,завершён
+gigaam,,,,,,,,,,,отсутствует

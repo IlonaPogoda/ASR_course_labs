@@ -1,0 +1,4 @@
+model,model_id,model_revision,decoding,wer,cer,audio_seconds,inference_seconds,rtf,device,precision,status
+whisper,,,,,,,,,,,отсутствует
+nemotron,,,,,,,,,,,отсутствует
+gigaam,ai-sage/GigaAM-v4,rnnt,"{""language"": ""en"", ""revision"": ""rnnt""}",0.0839,0.0481,6387.90,119.11,0.0186,cuda,float32,завершён

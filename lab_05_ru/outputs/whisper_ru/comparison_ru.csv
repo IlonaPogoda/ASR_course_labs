@@ -1,0 +1,4 @@
+model,model_id,model_revision,decoding,wer,cer,audio_seconds,inference_seconds,rtf,device,precision,status
+whisper,large-v3-turbo,default,"{""beam_size"": 5, ""language"": ""ru""}",0.0531,0.0145,8993.82,324.47,0.0361,cuda,float16,завершён
+nemotron,,,,,,,,,,,отсутствует
+gigaam,,,,,,,,,,,отсутствует
